@@ -1,8 +1,12 @@
 # Ex04 Time Table
 ## Date:2/12/26
+<<<<<<< HEAD
 ## reference. no : 26012702
 
 
+=======
+## reference no:26012702
+>>>>>>> d7ebaf5 (success)
 ## AIM
 To write a html webpage page to display your slot timetable.
 
@@ -26,8 +30,14 @@ Add your timetable using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
+<<<<<<< HEAD
 '''
 <!DOCTYPE html>
+=======
+
+'''
+<!DOCTYPE html>
+>>>>>>> d7ebaf5 (success)
 <html> 
 <head>
     <title>Timetable</title>
@@ -136,8 +146,18 @@ Execute the program using runserver command.
          </table>   
     </body>
 </html>
+<<<<<<< HEAD
 '''
+
+
 ## OUTPUT
+=======
+
+
+
+## Output
+![alt text](<Screenshot 2026-12-02 222504.png>)
+>>>>>>> d7ebaf5 (success)
 
 <img width="1238" height="852" alt="Screenshot 2026-12-02 222504" src="https://github.com/user-attachments/assets/4e263bc8-c07b-4848-8950-ac38ded45acd" />
 
